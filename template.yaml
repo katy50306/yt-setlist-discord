@@ -8,7 +8,7 @@ Description: yt-setlist-discord - 自動偵測 YouTube 歌單留言並發送到 
 Globals:
   Function:
     Timeout: 60
-    Runtime: nodejs22.x
+    Runtime: nodejs24.x
     MemorySize: 256
 
 Resources:
